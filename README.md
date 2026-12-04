@@ -1,4 +1,4 @@
-# mac_ai_mail_digest
+# MailManager
 
 A fully local, privacy-first macOS AI Research Digest agent powered by **Apple Mail (`Mail.app`)**, **[Deep Learning Monitor (`deeplearn.org`)](https://deeplearn.org)**, **Ollama (Local LLM)**, and **Obsidian Knowledge Graph**.
 
