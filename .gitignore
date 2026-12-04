@@ -1,0 +1,28 @@
+# Python & Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Secrets, Personal Config & Runtime Data (NEVER commit!)
+.env
+output/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# macOS & Editor Metadata
+.DS_Store
+.vscode/
+.idea/
+
+# Local scratch scripts & typos
+git.ignore
+test.py
+uav*.py
